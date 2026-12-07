@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Corner - Student Learning Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Study Corner</div>
+    <nav>
+      <a href="#courses">Modules</a>
+      <a href="#media">Lectures</a>
+      <a href="#notes">Notes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="page-container">
+    
+    <main>
+      
+      <section class="intro">
+        <h1>Welcome to Semester 4 Study Portal</h1>
+        <p>Find lecture slides, video tutorials, and weekly study guides for Full Stack Web Development.</p>
+      </section>
+
+      <section id="courses">
+        <h2>Core Modules</h2>
+        <div class="card-grid">
+          <article class="card featured">
+            <h3>5CS045: Full Stack Web Development</h3>
+            <p>Learn HTML5, CSS Grid, Flexbox, PHP, and MySQL database integration.</p>
+            <a href="https://www.w3schools.com" target="_blank">Open W3Schools Docs</a>
+          </article>
+
+          <article class="card">
+            <h3>5CS021: Numerical Methods</h3>
+            <p>Weekly problem sets, Python lab sheets, and exam revision notes.</p>
+            <a href="#notes-5cs021">View Notes</a>
+          </article>
+
+          <article class="card">
+            <h3>5CS022: Distributed Systems</h3>
+            <p>Client-server architecture, networking basics, and socket programming.</p>
+            <a href="#notes-5cs022">View Notes</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="media" class="media-section">
+        <h2>Multimedia Resources</h2>
+
+        <figure>
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Laptop showing HTML and CSS code on screen">
+          <figcaption>Figure 1: Setting up semantic HTML and CSS layouts in Sublime Text.</figcaption>
+        </figure>
+
+        <div class="media-box">
+          <h3>Sample Video Tutorial</h3>
+          <video width="100%" controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="media-box">
+          <h3>Week 1 Audio Summary</h3>
+          <audio controls>
+            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+            Your browser does not support the audio tag.
+          </audio>
+        </div>
+      </section>
+    </main>
+
+    
+    <aside id="notes">
+      <h2>Study Notes</h2>
+
+      <div id="notes-5cs021">
+        <h3>5CS021 Notes</h3>
+        <ul>
+          <li>Review root-finding methods and error formulas.</li>
+          <li>Practice basic Python lab scripts before class.</li>
+        </ul>
+      </div>
+
+      <div id="notes-5cs022">
+        <h3>5CS022 Notes</h3>
+        <ul>
+          <li>Revise client-server model and network layers.</li>
+          <li>Check lab notes on ports and sockets.</li>
+        </ul>
+      </div>
+
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="https://flexboxfroggy.com/" target="_blank">Flexbox Froggy Practice</a></li>
+        <li><a href="https://cssgridgarden.com/" target="_blank">CSS Grid Garden</a></li>
+        <li><a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs</a></li>
+      </ul>
+
+      <div class="notice">
+        <h3>Upcoming Deadlines</h3>
+        <p><strong>Week 1:</strong> Deploy portfolio &amp; workshop to Herald server.</p>
+        <p><strong>Week 7:</strong> Practical PHP &amp; MySQL Exam.</p>
+      </div>
+    </aside>
+
+  </div>
+
+  
+  <footer id="contact">
+    <p>5CS045 Full Stack Web Development | Herald College Kathmandu</p>
+  </footer>
+
+</body>
+</html>
