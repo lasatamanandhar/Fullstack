@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+  color: #3b2f2f;
+}
+
+/*Flexbox: Header & Navigation*/
+header {
+  background: #e8a5b8;
+  color: #2b1d22;
+  padding: 15px 20px;
+  border-bottom: 2px solid #d48ca1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+nav a {
+  color: #2b1d22;
+  text-decoration: none;
+  padding: 5px 8px;
+}
+
+nav a:hover {
+  background: #f4d6df;
+  border-radius: 4px;
+}
+
+/*CSS Grid: Main Page Shell */
+.page-container {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 15px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+section, aside {
+  background: #fffaf6;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid #e5cfc5;
+  border-radius: 6px;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+  color: #6e3547;
+}
+
+/*CSS Grid: Cards Section*/
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+.card {
+  background: #fdf2f5;
+  padding: 14px;
+  border: 1px solid #e2b8c4;
+  border-radius: 5px;
+}
+
+.card:hover {
+  background: #fae4ea;
+  border-color: #c9899c;
+}
+
+/* Image & Media Sizing */
+img, video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 10px 0;
+  border-radius: 4px;
+}
+
+figure {
+  margin: 12px 0;
+}
+
+figcaption {
+  font-size: 14px;
+  color: #6b5656;
+}
+
+/* Footer */
+footer {
+  background: #e8a5b8;
+  color: #2b1d22;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  border-top: 2px solid #d48ca1;
+}
+
+/*Tablet View*/
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .featured {
+    grid-column: 1 / 3;
+  }
+}
+
+/*Desktop View*/
+@media (min-width: 1024px) {
+  .page-container {
+    grid-template-columns: 3fr 1fr;
+  }
+}
